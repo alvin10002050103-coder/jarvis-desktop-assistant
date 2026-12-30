@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jarvis-desktop-assistant"
-version = "0.5.0"
+version = "0.5.1"
 description = "Traditional Chinese desktop assistant with optional speech and AI chat"
 readme = "README.md"
 requires-python = ">=3.10"

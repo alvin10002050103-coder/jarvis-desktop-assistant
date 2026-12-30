@@ -2,7 +2,7 @@
 
 This document proposes work; unchecked items are not implemented.
 
-## 0.5.0 preview
+## 0.5.x preview
 
 - [x] Separate core and CLI modules.
 - [x] Add dependency-free text and local-only command modes.
@@ -10,7 +10,7 @@ This document proposes work; unchecked items are not implemented.
 - [x] Add English and Traditional Chinese documentation.
 - [x] Add local unit tests and GitHub Actions configuration.
 - [ ] Verify voice features on a physical Windows computer.
-- [ ] Publish the repository and prerelease after owner approval.
+- [x] Publish the repository and first prerelease.
 
 ## Potential future development
 

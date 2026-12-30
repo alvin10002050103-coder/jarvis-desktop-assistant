@@ -23,7 +23,7 @@ class CliTests(unittest.TestCase):
             with self.assertRaises(SystemExit) as error:
                 main(["--version"])
         self.assertEqual(error.exception.code, 0)
-        self.assertIn("0.5.0", output.getvalue())
+        self.assertIn("0.5.1", output.getvalue())
 
 
 if __name__ == "__main__":

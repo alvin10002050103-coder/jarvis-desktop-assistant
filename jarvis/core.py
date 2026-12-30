@@ -41,9 +41,11 @@ class Assistant:
         if lower in ("幫助", "指令", "help"):
             return "可以問我問題，也可以說時間、日期、搜尋加上關鍵字、開啟 YouTube、清除對話或離開。", True
         if lower in ("時間", "現在時間", "現在幾點", "time"):
-            return self.clock().strftime("現在時間 %H 點 %M 分。"), True
+            now = self.clock()
+            return f"現在時間 {now.hour:02d} 點 {now.minute:02d} 分。", True
         if lower in ("日期", "今天日期", "今天幾號", "date"):
-            return self.clock().strftime("今天是 %Y 年 %m 月 %d 日。"), True
+            now = self.clock()
+            return f"今天是 {now.year:04d} 年 {now.month:02d} 月 {now.day:02d} 日。", True
         url = None
         if lower.replace(" ", "") == "開啟youtube":
             url = "https://www.youtube.com"

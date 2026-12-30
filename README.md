@@ -4,7 +4,7 @@
 
 A small, extensible terminal-based assistant for Traditional Chinese speakers. It combines deterministic local commands, optional AI chat, and optional speech input/output.
 
-**Status:** 0.5.0 preview, derived from the original JARVIS V0.4 project. Windows is the original voice development platform; voice support on other systems has not been validated. Text mode is intended for Windows, macOS and Linux.
+**Status:** 0.5.1 preview, derived from the original JARVIS V0.4 project. Windows is the original voice development platform; voice support on other systems has not been validated. Text mode is intended for Windows, macOS and Linux.
 
 ## Features
 

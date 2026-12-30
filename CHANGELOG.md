@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1-preview — 2026-12-30
+
+- Fixed locale-dependent Chinese date and time formatting on Windows Python 3.10.
+
 ## 0.5.0-preview — 2026-12-29
 
 - Converted the V0.4 single-script assistant into reusable core and CLI modules.
